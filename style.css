@@ -1,0 +1,146 @@
+body{
+    margin: 0;
+    padding: 0;
+    height: 100vh;
+    width: 100vw;
+    overflow: hidden;
+    position: relative;
+}
+.video-bg{
+    position: fixed;
+    top: 0;
+    left: 0;
+    min-height: 100%;
+    min-width: 100%;
+    z-index: -1;
+    object-fit: cover;
+}
+
+.element{
+    width: 80px;
+    height: 90px;
+    background: linear-gradient(135deg,#ff9203, #454549);
+    
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    justify-content: space-evenly;
+}
+.atomic-number{
+    position: absolute;
+    top: 2px;
+    left: 6px;
+    font-size: 0.65rem;
+
+}
+.symbol{
+    font-size: 1.6rem;
+
+}
+.name{
+    font-size: 0.65rem;
+    position: absolute;
+    bottom: 4px;
+}
+.helium{
+    background: linear-gradient(135deg , #6a2f5f, #3d3a3d);
+     width: 80px;
+    height: 90px;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    justify-content: space-evenly;
+}
+.berylium{
+    width: 80px;
+    height: 90px;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    justify-content: space-evenly;
+    background: linear-gradient(135deg , #fc02eb, #424140);
+}
+.boron{
+     width: 80px;
+    height: 90px;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    justify-content: space-evenly;
+    background: linear-gradient(135deg , #56bcf7, #5a5958);
+}
+.carbon{
+    background: linear-gradient(135deg , #10748f, #464747);
+     width: 80px;
+    height: 90px;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    justify-content: space-evenly;
+}
+.lan{
+    background: linear-gradient(135deg , #a61111, #121212);
+     width: 80px;
+    height: 90px;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    justify-content: space-evenly;
+}
+.aci{
+    background: linear-gradient(135deg , #2211a6, #121212);
+     width: 80px;
+    height: 90px;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    justify-content: space-evenly;
+}
+.almu{
+    background: linear-gradient(135deg , #03f327, #121212);
+     width: 80px;
+    height: 90px;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    justify-content: space-evenly;
+}
+.si{
+    background: linear-gradient(135deg , #036cff, #121212);
+     width: 80px;
+    height: 90px;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    justify-content: space-evenly;
+}
+.hydro{
+    background: linear-gradient(135deg , #b0f906, #121212);
+     width: 80px;
+    height: 90px;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    justify-content: space-evenly;
+}
+@keyframes float{
+    0%{
+        transform:translate(-50%,-50%) translate(0,0) rotate(0deg);
+    }
+    100%{
+        transform:translate(-50%,-50%) translate( 50px,-50px) rotate(360deg);
+            
+    }
+}
+.grid{
+   
+    animation: float 10s infinite  ease-in-out;
+    position: absolute;
+   top: 50%;
+    left: 50%;
+    transform: translate(-50%,-50%);
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+   gap: 10px;
+}
