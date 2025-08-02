@@ -25,6 +25,7 @@ body{
     align-items: center;
     flex-direction: column;
     justify-content: space-evenly;
+    animation: float 10s ease-in-out infinite alternate 0.2s;
 }
 .atomic-number{
     position: absolute;
@@ -50,6 +51,7 @@ body{
     align-items: center;
     flex-direction: column;
     justify-content: space-evenly;
+   animation: float 10s ease-in-out infinite alternate 0.5s;
 }
 .berylium{
     width: 80px;
@@ -59,6 +61,7 @@ body{
     flex-direction: column;
     justify-content: space-evenly;
     background: linear-gradient(135deg , #fc02eb, #424140);
+animation: float 10s ease-in-out infinite alternate 0.7s;
 }
 .boron{
      width: 80px;
@@ -68,6 +71,7 @@ body{
     flex-direction: column;
     justify-content: space-evenly;
     background: linear-gradient(135deg , #56bcf7, #5a5958);
+   animation: float 10s ease-in-out infinite alternate 1s;
 }
 .carbon{
     background: linear-gradient(135deg , #10748f, #464747);
@@ -77,6 +81,7 @@ body{
     align-items: center;
     flex-direction: column;
     justify-content: space-evenly;
+    animation: float 10s ease-in-out infinite alternate 1.2s;
 }
 .lan{
     background: linear-gradient(135deg , #a61111, #121212);
@@ -86,6 +91,7 @@ body{
     align-items: center;
     flex-direction: column;
     justify-content: space-evenly;
+   animation: float 10s ease-in-out infinite alternate 1.5s;
 }
 .aci{
     background: linear-gradient(135deg , #2211a6, #121212);
@@ -95,6 +101,7 @@ body{
     align-items: center;
     flex-direction: column;
     justify-content: space-evenly;
+    animation: float 10s ease-in-out infinite alternate 1.7s;
 }
 .almu{
     background: linear-gradient(135deg , #03f327, #121212);
@@ -104,6 +111,7 @@ body{
     align-items: center;
     flex-direction: column;
     justify-content: space-evenly;
+    animation: float 10s ease-in-out infinite alternate 2s;
 }
 .si{
     background: linear-gradient(135deg , #036cff, #121212);
@@ -113,6 +121,7 @@ body{
     align-items: center;
     flex-direction: column;
     justify-content: space-evenly;
+    animation: float 10s ease-in-out infinite alternate 2.2s;
 }
 .hydro{
     background: linear-gradient(135deg , #b0f906, #121212);
@@ -122,25 +131,15 @@ body{
     align-items: center;
     flex-direction: column;
     justify-content: space-evenly;
+  animation: float 10s ease-in-out infinite alternate 2.5s;
 }
 @keyframes float{
     0%{
-        transform:translate(-50%,-50%) translate(0,0) rotate(0deg);
+       transform:  translate(0) ;
     }
     100%{
-        transform:translate(-50%,-50%) translate( 50px,-50px) rotate(360deg);
+        transform: translateY(-40px);
             
     }
 }
-.grid{
-   
-    animation: float 10s infinite  ease-in-out;
-    position: absolute;
-   top: 50%;
-    left: 50%;
-    transform: translate(-50%,-50%);
-    display: flex;
-    flex-wrap: wrap;
-    justify-content: center;
-   gap: 10px;
-}
+
